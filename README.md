@@ -1,2 +1,2 @@
-# Trails-of-ColdSteel-parche-Espa-ol
+# Trails of the Coldsteel Parche Español.
 Parche de Traducción al español por ZemuriaTraducciones de Trails of ColdSteel
